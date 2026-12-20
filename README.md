@@ -1,4 +1,3 @@
-# exp_6_study_and_characterization_of_h_plane_tee
 
 # Experiment 6 — Study and Characterization of H-Plane Tee
 
